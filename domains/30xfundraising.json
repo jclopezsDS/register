@@ -1,0 +1,17 @@
+{
+  "owner": {
+    "username": "jclopezsDS"
+  },
+  "description": "30x Founder Platform - VC Pipeline & Fundraising Tools",
+  "records": {
+    "TXT": [
+      "v=spf1 include:_spf.resend.com ~all"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "value": "feedback-smtp.resend.com"
+      }
+    ]
+  }
+}
